@@ -73,8 +73,6 @@ Welcome to my GitHub profile!
 
 - **Azerbaijani**: Native  
 - **English**: Advanced  
-- **Russian**: Advanced  
-- **Turkish**: Advanced
 
 ---
 
