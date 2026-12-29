@@ -72,21 +72,26 @@ I build the part of software that users never see: the server, the database and 
 
 ---
 
-## 🎯 Languages I Speak
+## 🎯 Languages
 
-🇦🇿 Azerbaijani (native) · 🇬🇧 English (advanced)
+- **Azerbaijani**: Native  
+- **English**: Advanced  
 
 ---
 
 ## 🌍 Interests
 
-🎱 Playing snooker · 🛫 Traveling and exploring new cultures
+When I’m not coding, you’ll likely find me:  
+- 🔴⚫️ Playing snooker  
+- 🛫 Traveling and exploring new cultures  
+- 🌎 Growing as a team player and improving adaptability across technical and cultural environments
 
 ---
 
-## 📫 Contact
+## 📫 How to Reach Me
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:guliyev.yavar@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/yavarguliyev10/)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/yavarguliyev)
-[![WhatsApp +36 70 202 3270](https://img.shields.io/badge/WhatsApp%20%2B36%2070%20202%203270-25D366?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/36702023270)
+![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white) **Email**: [guliyev.yavar@gmail.com](mailto:guliyev.yavar@gmail.com)  
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github) **GitHub**: [yavarguliyev](https://github.com/yavarguliyev)  
+![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin) **LinkedIn**: [yavarguliyev10](https://www.linkedin.com/in/yavarguliyev10/)  
+![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram) **Telegram**: [yavarguliyev](https://t.me/yavarguliyev)  
+![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp) **WhatsApp**: [+36 70 202 3270](https://wa.me/36702023270)
